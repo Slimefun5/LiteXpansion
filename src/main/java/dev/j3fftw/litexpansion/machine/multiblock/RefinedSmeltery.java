@@ -25,13 +25,13 @@ public class RefinedSmeltery extends CraftingMultiBlock {
         "&7Used to refine ingots"
     );
 
-    private static final ItemStack STONE_BRICKS = new ItemStack(MaterialCompat.safe(XMaterial.STONE_BRICKS));
+    private static final ItemStack STONE_BRICKS = MaterialCompat.stack(XMaterial.STONE_BRICKS);
 
     public RefinedSmeltery() {
         super(Items.LITEXPANSION, Items.REFINED_SMELTERY, new ItemStack[] {
-            null, new ItemStack(MaterialCompat.safe(XMaterial.STONE_BRICK_WALL)), null,
-            STONE_BRICKS, new ItemStack(MaterialCompat.safe(XMaterial.DISPENSER)), STONE_BRICKS,
-            null, new ItemStack(MaterialCompat.safe(XMaterial.FLINT_AND_STEEL)), null
+            null, MaterialCompat.stack(XMaterial.STONE_BRICK_WALL), null,
+            STONE_BRICKS, MaterialCompat.stack(XMaterial.DISPENSER), STONE_BRICKS,
+            null, MaterialCompat.stack(XMaterial.FLINT_AND_STEEL), null
         }, new ItemStack[0], BlockFace.DOWN);
     }
 
