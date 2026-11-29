@@ -9,12 +9,12 @@ import io.github.thebusybiscuit.slimefun5.core.multiblocks.MultiBlockMachine;
 import io.github.thebusybiscuit.slimefun5.implementation.Slimefun;
 import io.github.thebusybiscuit.slimefun5.implementation.items.backpacks.SlimefunBackpack;
 import io.github.thebusybiscuit.slimefun5.libraries.dough.items.CustomItemStack;
-import io.github.thebusybiscuit.slimefun5.libraries.dough.items.ItemUtils;
 import io.github.thebusybiscuit.slimefun5.libraries.paperlib.PaperLib;
 import io.github.thebusybiscuit.slimefun5.utils.SlimefunUtils;
 import me.mrCookieSlime.Slimefun.api.BlockStorage;
 import dev.j3fftw.litexpansion.compat.MaterialCompat;
 import io.github.thebusybiscuit.slimefun5.libraries.xseries.XMaterial;
+import io.github.thebusybiscuit.slimefun5.utils.compatibility.InventoryCompat;
 import org.bukkit.Bukkit;
 import org.bukkit.ChatColor;
 import dev.j3fftw.litexpansion.compat.ParticleCompat;
@@ -91,7 +91,7 @@ public abstract class CraftingMultiBlock extends MultiBlockMachine {
                 ItemStack item = inv.getContents()[j];
 
                 if (item != null && item.getType() != MaterialCompat.safe(XMaterial.AIR)) {
-                    ItemUtils.consumeItem(item, true);
+                    InventoryCompat.consumeSlot(inv, j, 1, true);
                 }
             }
 
