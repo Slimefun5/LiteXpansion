@@ -25,14 +25,14 @@ public class MetalForge extends CraftingMultiBlock {
         "&7Used to Forge Metals"
     );
 
-    private static final ItemStack anvil = MaterialCompat.stack(XMaterial.ANVIL);
-    private static final ItemStack ironBlock = MaterialCompat.stack(XMaterial.IRON_BLOCK);
+    private static final ItemStack anvil = new ItemStack(MaterialCompat.safe(XMaterial.ANVIL));
+    private static final ItemStack ironBlock = new ItemStack(MaterialCompat.safe(XMaterial.IRON_BLOCK));
 
     public MetalForge() {
         super(Items.LITEXPANSION, Items.METAL_FORGE, new ItemStack[] {
-            anvil, MaterialCompat.stack(XMaterial.STONE_BRICK_WALL), anvil,
-            ironBlock, MaterialCompat.stack(XMaterial.DISPENSER), ironBlock,
-            null, MaterialCompat.stack(XMaterial.DIAMOND_BLOCK), null
+            anvil, new ItemStack(MaterialCompat.safe(XMaterial.STONE_BRICK_WALL)), anvil,
+            ironBlock, new ItemStack(MaterialCompat.safe(XMaterial.DISPENSER)), ironBlock,
+            null, new ItemStack(MaterialCompat.safe(XMaterial.DIAMOND_BLOCK)), null
         }, new ItemStack[0], BlockFace.DOWN);
     }
 
