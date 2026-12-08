@@ -131,7 +131,7 @@ final class ItemSetup {
             this.rubberItem = SlimefunItem.getById("SLIMETECH_RUBBER").getItem();
         } else {
             this.rubberItem = Items.RUBBER.item();
-            registerNonPlaceableItem(Items.RUBBER, RubberSynthesizer.RECIPE_TYPE, SlimefunItems.OIL_BUCKET.item());
+            registerNonPlaceableItem(Items.RUBBER, 8, RubberSynthesizer.RECIPE_TYPE, SlimefunItems.OIL_BUCKET.item());
             new RubberSynthesizer().register(plugin);
         }
     }
